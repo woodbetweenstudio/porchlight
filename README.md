@@ -12,7 +12,7 @@ minutes to reach everyone. The roster prints for when the power and cell service
 
 Built for the AWS **Amplify Your Ideas** competition, category **#social-good** (climate resilience).
 
-- **Live app:** https://preview-ta62--porchlight.amplify.app
+- **Live app:** https://porchlight.amplify.app
 - **Try it with no account:** open the live app and choose **Try the demo** (or add `?demo=1`). Demo data is fictional and stays in your browser.
 
 ## How it uses AWS

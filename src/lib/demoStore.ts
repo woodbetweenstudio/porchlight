@@ -20,7 +20,7 @@ export function seed(): DemoData {
       n('June P.', '114 Maple St', ['power_dependent', 'lives_alone'], 'Home oxygen concentrator. Daughter in Nashville.'),
       n('Earl & Dot W.', '120 Maple St', ['mobility', 'no_vehicle'], 'Dot uses a walker. Knock loudly.'),
       n('Rosa M.', 'Lot 7, Shady Acres', ['mobile_home', 'caregiver_needed'], 'Two grandkids most weekends.'),
-      n('Mr. Hollis T.', '9 Church St', ['hearing_vision', 'lives_alone', 'no_phone'], 'Hard of hearing. Text his neighbor Ray.'),
+      n('Mr. Hollis T.', '9 Church St', ['hearing_vision', 'lives_alone'], 'Hard of hearing. Text his neighbor Ray.'),
       n('Ana & baby Luis', 'Lot 12, Shady Acres', ['mobile_home', 'no_vehicle']),
       n('Bev K.', '203 Oak Ave', ['lives_alone']),
       n('The Nguyen family', '31 Elm Ct', ['power_dependent'], 'Son uses a home ventilator at night.'),

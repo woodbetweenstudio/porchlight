@@ -19,7 +19,7 @@ with sync_playwright() as p:
     pg.screenshot(path=shots + '/demo-circle.png')
     pg.select_option('select', 'tornado'); pg.get_by_role('button', name='Start round').click()
     pg.get_by_role('heading', name='Tornado check-in').wait_for()
-    check('demo: tornado ranks hearing-impaired no-phone Mr. Hollis first, mobile homes next', 'Hollis' in pg.locator('ol.roster li').first.inner_text() and 'Rosa' in pg.locator('ol.roster li').nth(1).inner_text())
+    check('demo: tornado puts the two mobile homes first', 'Rosa' in pg.locator('ol.roster li').first.inner_text() and 'Ana' in pg.locator('ol.roster li').nth(1).inner_text())
     pg.locator('ol.roster li').first.get_by_role('button', name='Safe').click()
     pg.locator('ol.roster li').nth(1).get_by_role('button', name='Needs help').click()
     pg.wait_for_timeout(500)
