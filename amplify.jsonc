@@ -1,0 +1,16 @@
+{
+  // Amplify Gen 3 app config (written for `aws amplifygen3`; see README "Deploy").
+  "name": "porchlight",
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html",
+  "backend": {
+    "auth": {
+      "appName": "Porchlight",
+      "emailAndPassword": { "enabled": true }
+    }
+  }
+}
